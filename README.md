@@ -69,6 +69,7 @@ I'm a networks undergraduate who loves building things, breaking things, and wri
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
@@ -103,6 +104,7 @@ I'm a networks undergraduate who loves building things, breaking things, and wri
 
 | Project | Description | Tools |
 |---|---|---|
+| [🗂️ Active Directory Home Lab](https://netwithhiru.blogspot.com/2026/12/i-built-company-network-on-8gb-laptop.html) | Windows Server 2025 domain with OUs, users, security groups, DNS and DHCP, plus a pfSense gateway | VMware · Windows Server · pfSense |
 | [🌐 SubnetSphere](https://github.com/hiruranasinghe/SubnetSphere.git) | Small office network simulation connecting Accounts & Delivery departments with full subnetting and routing | Cisco Packet Tracer |
 | [🏢 Bonalbo Branch Network](https://github.com/hiruranasinghe/bonalbo-branch-network-vlan-design) | Branch office VLAN design with secure departmental separation and scalable LAN architecture | Cisco Packet Tracer |
 | [🏨 VMH-OSPF-VLAN Architecture](https://github.com/hiruranasinghe/VMH-OSPF-VLAN-Architecture) | Enterprise multi-floor hotel network with OSPF, VLAN, DHCP, SSH, wireless & port security | Cisco Packet Tracer |
@@ -135,6 +137,7 @@ I'm a networks undergraduate who loves building things, breaking things, and wri
 | 08 | When Your Router Turns Out to Be a Server - Home Network Lab | `Networking` | [Read →](https://netwithhiru.blogspot.com/2026/09/when-your-router-turns-out-to-be-server.html) |
 | 09 | Seeing the Invisible - My First Deep Dive into Nmap & Wireshark | `Security / Networking` | [Read →](https://netwithhiru.blogspot.com/2026/11/seeing-invisible-my-first-deep-dive.html) |
 | 10 | I Built a Company Network in the Cloud, Then Broke It Eight Times | `Cloud / Security` | [Read →](https://netwithhiru.blogspot.com) |
+| 11 | I Built a Company Network on an 8GB Laptop (and Broke It a Few Times) | `Networking / Active Directory` | [Read →](https://netwithhiru.blogspot.com/2026/12/i-built-company-network-on-8gb-laptop.html) |
 
 ---
 
